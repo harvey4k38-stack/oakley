@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-emerald-950: #1B3022;
+  --color-emerald-900: #1A2F23;
+  --color-emerald-800: #2C4435;
+  --color-emerald-700: #3E5A47;
+  --color-emerald-100: #F1F3EE;
+  --color-emerald-50: #F8F9F5;
+
+  --color-amber-500: #B68D40;
+  --color-amber-400: #C59B4C;
+  --color-amber-300: #D8B062;
+
+  --color-stone-50: #FDFCF9;
+  --color-stone-100: #F8F9F5;
+  --color-stone-200: #E9EBE2;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: #FDFCF9;
+    color: #1A2F23;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  /* iOS Safari zooms the page in on focus if a form field's font-size is under 16px */
+  @media (max-width: 767px) {
+    input, select, textarea {
+      font-size: 16px !important;
+    }
+  }
+}
+
+/* Custom scrollbar and utilities for Editorial Aesthetic */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe-area helpers for iPhone notch / home indicator */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}

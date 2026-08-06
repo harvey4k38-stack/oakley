@@ -1,0 +1,6 @@
+{
+  "name": "Oakley Trees & Green",
+  "description": "Professional Tree Surgery & Garden Services by a Certified Arborist in the West Midlands. Tree removal, pruning, hedge care, and garden clearance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
