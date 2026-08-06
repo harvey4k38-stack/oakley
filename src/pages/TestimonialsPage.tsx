@@ -18,7 +18,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({ onOpenQuoteM
             Customer Reviews & Testimonials
           </h1>
           <p className="text-stone-200 text-sm sm:text-base mt-2 max-w-2xl leading-relaxed">
-            Read real feedback from homeowners, estate managers, and local businesses who trust Oakley Trees & Green for reliable arboricultural care.
+            Read real feedback from customers who trust Oakley Trees & Green for reliable arboricultural care.
           </p>
         </div>
       </section>

@@ -34,7 +34,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenQuoteModal
     { icon: DollarSign, title: 'Competitive Prices', desc: 'Honest, itemized pricing with 100% free no-obligation written quotes.' },
     { icon: Users, title: 'Personal Attention', desc: 'Every job is personally overseen by Tom, not handed off to a call centre.' },
     { icon: ThumbsUp, title: 'Excellent Service', desc: 'Punctual, polite, and dedicated to leaving your garden cleaner than we found it.' },
-    { icon: Star, title: '5-Star Reputation', desc: 'Overwhelmingly positive Google reviews from satisfied homeowners and estates.' },
+    { icon: Star, title: '5-Star Rated', desc: 'See what our clients are saying about the quality of our work.' },
     { icon: CheckCircle2, title: 'Free Quotations', desc: 'No sales pressure or hidden fees — just honest expert advice from Tom.' }
   ];
 
@@ -137,7 +137,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenQuoteModal
             </div>
             <div className="p-6 rounded-3xl bg-white/5 border border-white/10">
               <div className="text-3xl sm:text-4xl font-serif italic text-[#B68D40] mb-1">5.0 ★</div>
-              <div className="text-[10px] text-stone-300 font-bold uppercase tracking-[0.2em]">Google Customer Rating</div>
+              <div className="text-[10px] text-stone-300 font-bold uppercase tracking-[0.2em]">Customer Rating</div>
             </div>
           </div>
         </div>
@@ -312,7 +312,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenQuoteModal
               What Our Clients Say
             </h2>
             <p className="text-stone-300 text-sm mt-2 font-sans">
-              Verified reviews from homeowners across the West Midlands.
+              Real feedback from homeowners across the West Midlands.
             </p>
           </div>
 
@@ -330,7 +330,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenQuoteModal
                       ))}
                     </div>
                     <span className="text-[10px] bg-white/10 text-stone-200 px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">
-                      Google Review
+                      Verified Client
                     </span>
                   </div>
 

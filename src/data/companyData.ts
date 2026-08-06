@@ -412,52 +412,12 @@ export const BEFORE_AFTER_PROJECTS: BeforeAfterProject[] = [
 export const TESTIMONIALS_DATA: Testimonial[] = [
   {
     id: 'rev-1',
-    author: 'David & Sarah M.',
-    location: 'Birmingham',
+    author: 'Harvey',
+    location: 'West Midlands',
     rating: 5,
-    date: '2 weeks ago',
-    serviceType: 'Tree Surgery & Crown Reduction',
-    content: 'Tom and the Oakley team were outstanding! They reduced our massive Oak tree safely and left the garden cleaner than when they arrived. Polite, professional, and highly skilled. Will recommend to all neighbors!',
-    verified: true
-  },
-  {
-    id: 'rev-2',
-    author: 'Robert Jenkins',
-    location: 'Dudley',
-    rating: 5,
-    date: '1 month ago',
-    serviceType: 'Storm Damage Tree Removal',
-    content: 'A large bough snapped in bad weather and landed on our driveway, blocking our cars. Called Tom and he came out promptly to clear it. Quick, safe, and reasonably priced. True life saver.',
-    verified: true
-  },
-  {
-    id: 'rev-3',
-    author: 'Clara Harrison',
-    location: 'Solihull',
-    rating: 5,
-    date: '1 month ago',
-    serviceType: 'Hedge Trimming & Garden Clearance',
-    content: 'Our conifer hedge was completely out of control. Tom trimmed it straight as a die and cleared away all the overgrown brambles in a single afternoon. Fantastic work!',
-    verified: true
-  },
-  {
-    id: 'rev-4',
-    author: 'Marcus Vance',
-    location: 'Sutton Coldfield',
-    rating: 5,
-    date: '2 months ago',
-    serviceType: 'Garden Maintenance',
-    content: 'We use Oakley Trees & Green for our regular garden upkeep in Sutton Coldfield. Tom is always punctual, works safely, and delivers 5-star results consistently.',
-    verified: true
-  },
-  {
-    id: 'rev-5',
-    author: 'Helen & Peter Croft',
-    location: 'West Bromwich',
-    rating: 5,
-    date: '3 months ago',
-    serviceType: 'Garden Clearance',
-    content: 'Our overgrown back garden was a jungle of brambles and self-seeded saplings. Tom cleared the lot in a single day and left it raked level and ready for us to replant. Excellent!',
+    date: 'August 2026',
+    serviceType: 'Tree Removal',
+    content: 'Tom cleared 3 huge trees from my garden creating way more space and making the garden bigger, waste was all disposed of and the job was done perfectly.',
     verified: true
   }
 ];
